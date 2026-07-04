@@ -1,0 +1,24 @@
+/* RANA vs MOSQUITOS · marco mínimo: todo el juego vive en el canvas */
+* { margin:0; padding:0; box-sizing:border-box; }
+html,body {
+  width:100%; height:100%;
+  background:#0e0a1a;
+  overflow:hidden;
+  touch-action:none;
+  -webkit-user-select:none; user-select:none;
+  -webkit-tap-highlight-color:transparent;
+  -webkit-touch-callout:none;
+}
+#wrap {
+  position:fixed; inset:0;
+  display:flex; align-items:center; justify-content:center;
+  /* respetar notch y barras del sistema en móvil */
+  padding:env(safe-area-inset-top) env(safe-area-inset-right)
+          env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+canvas {
+  display:block;
+  image-rendering:pixelated;
+  image-rendering:crisp-edges;
+  background:#000;
+}
